@@ -1,0 +1,5 @@
+streamlit
+plotly
+pandas
+kagglehub[pandas-datasets]
+numpy
